@@ -1,0 +1,25 @@
+:root {
+  /* Nebular Space Palette */
+  --color-bg-deep: #050511;     /* Deep Space Black */
+  --color-bg-surface: #0f1026;  /* Nebula Surface */
+  --color-primary: #7b2cbf;     /* Purple Nebula */
+  --color-secondary: #3a86ff;   /* Star Blue */
+  --color-accent: #f72585;      /* Plasma Pink */
+  
+  --color-text-main: #f0f0f5;
+  --color-text-muted: #a0a0b0;
+  
+  --shadow-glow: 0 0 20px rgba(123, 44, 191, 0.3);
+  --glass-bg: rgba(255, 255, 255, 0.05);
+  --glass-border: rgba(255, 255, 255, 0.1);
+  
+  /* Spacing */
+  --space-sm: 8px;
+  --space-md: 16px;
+  --space-lg: 24px;
+  --space-xl: 40px;
+  
+  /* Radius */
+  --radius-md: 12px;
+  --radius-lg: 20px;
+}
